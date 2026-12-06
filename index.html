@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskBuddy - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>TaskBuddy</h1>
+            <p>Your friendly Task Manager</p>
+        </header>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter your task...">
+
+            <button id="addTaskBtn">Add Task</button>
+
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <select id="category">
+                <option value="General">General</option>
+                <option value="College">College</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+            </select>
+        </div>
+        <div class="filters">
+    <button onclick="filterTasks('All')">All</button>
+    <button onclick="filterTasks('Pending')">Pending</button>
+    <button onclick="filterTasks('Completed')">Completed</button>
+</div>
+        <div id="taskList">
+            <!-- Tasks will appear here -->
+        </div>
+
+        <div class="progress-section">
+            <p id="progressText">0 out of 0 tasks completed</p>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </div>
+
+        <button id="clearAllBtn">Clear All Tasks</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
